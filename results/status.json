@@ -1,0 +1,182 @@
+[
+  {
+    "target": "BD_Visc",
+    "model": "Mean_Baseline",
+    "status": "TRAINED",
+    "artifact": "artifacts/BD_Visc_Mean_Baseline.mean.json"
+  },
+  {
+    "target": "BD_Visc",
+    "model": "Elastic_Net",
+    "status": "TRAINED",
+    "artifact": "artifacts/BD_Visc_Elastic_Net.joblib"
+  },
+  {
+    "target": "BD_Visc",
+    "model": "Random_Forest",
+    "status": "TRAINED",
+    "artifact": "artifacts/BD_Visc_Random_Forest.joblib"
+  },
+  {
+    "target": "BD_Visc",
+    "model": "TabM",
+    "status": "TRAINED",
+    "artifact": "artifacts/BD_Visc_TabM.pt"
+  },
+  {
+    "target": "BD_Visc",
+    "model": "LimiX",
+    "status": "TRAINED",
+    "artifact": "artifacts/BD_Visc_LimiX.npz"
+  },
+  {
+    "target": "BD_Dens",
+    "model": "Mean_Baseline",
+    "status": "TRAINED",
+    "artifact": "artifacts/BD_Dens_Mean_Baseline.mean.json"
+  },
+  {
+    "target": "BD_Dens",
+    "model": "Elastic_Net",
+    "status": "TRAINED",
+    "artifact": "artifacts/BD_Dens_Elastic_Net.joblib"
+  },
+  {
+    "target": "BD_Dens",
+    "model": "Random_Forest",
+    "status": "TRAINED",
+    "artifact": "artifacts/BD_Dens_Random_Forest.joblib"
+  },
+  {
+    "target": "BD_Dens",
+    "model": "TabM",
+    "status": "TRAINED",
+    "artifact": "artifacts/BD_Dens_TabM.pt"
+  },
+  {
+    "target": "BD_Dens",
+    "model": "LimiX",
+    "status": "TRAINED",
+    "artifact": "artifacts/BD_Dens_LimiX.npz"
+  },
+  {
+    "target": "Flash",
+    "model": "Mean_Baseline",
+    "status": "TRAINED",
+    "artifact": "artifacts/Flash_Mean_Baseline.mean.json"
+  },
+  {
+    "target": "Flash",
+    "model": "Elastic_Net",
+    "status": "TRAINED",
+    "artifact": "artifacts/Flash_Elastic_Net.joblib"
+  },
+  {
+    "target": "Flash",
+    "model": "Random_Forest",
+    "status": "TRAINED",
+    "artifact": "artifacts/Flash_Random_Forest.joblib"
+  },
+  {
+    "target": "Flash",
+    "model": "TabM",
+    "status": "TRAINED",
+    "artifact": "artifacts/Flash_TabM.pt"
+  },
+  {
+    "target": "Flash",
+    "model": "LimiX",
+    "status": "TRAINED",
+    "artifact": "artifacts/Flash_LimiX.npz"
+  },
+  {
+    "target": "CV",
+    "model": "Mean_Baseline",
+    "status": "TRAINED",
+    "artifact": "artifacts/CV_Mean_Baseline.mean.json"
+  },
+  {
+    "target": "CV",
+    "model": "Elastic_Net",
+    "status": "TRAINED",
+    "artifact": "artifacts/CV_Elastic_Net.joblib"
+  },
+  {
+    "target": "CV",
+    "model": "Random_Forest",
+    "status": "TRAINED",
+    "artifact": "artifacts/CV_Random_Forest.joblib"
+  },
+  {
+    "target": "CV",
+    "model": "TabM",
+    "status": "TRAINED",
+    "artifact": "artifacts/CV_TabM.pt"
+  },
+  {
+    "target": "CV",
+    "model": "LimiX",
+    "status": "TRAINED",
+    "artifact": "artifacts/CV_LimiX.npz"
+  },
+  {
+    "target": "Cloud",
+    "model": "Mean_Baseline",
+    "status": "TRAINED",
+    "artifact": "artifacts/Cloud_Mean_Baseline.mean.json"
+  },
+  {
+    "target": "Cloud",
+    "model": "Elastic_Net",
+    "status": "TRAINED",
+    "artifact": "artifacts/Cloud_Elastic_Net.joblib"
+  },
+  {
+    "target": "Cloud",
+    "model": "Random_Forest",
+    "status": "TRAINED",
+    "artifact": "artifacts/Cloud_Random_Forest.joblib"
+  },
+  {
+    "target": "Cloud",
+    "model": "TabM",
+    "status": "TRAINED",
+    "artifact": "artifacts/Cloud_TabM.pt"
+  },
+  {
+    "target": "Cloud",
+    "model": "LimiX",
+    "status": "TRAINED",
+    "artifact": "artifacts/Cloud_LimiX.npz"
+  },
+  {
+    "target": "Pour",
+    "model": "Mean_Baseline",
+    "status": "TRAINED",
+    "artifact": "artifacts/Pour_Mean_Baseline.mean.json"
+  },
+  {
+    "target": "Pour",
+    "model": "Elastic_Net",
+    "status": "TRAINED",
+    "artifact": "artifacts/Pour_Elastic_Net.joblib"
+  },
+  {
+    "target": "Pour",
+    "model": "Random_Forest",
+    "status": "TRAINED",
+    "artifact": "artifacts/Pour_Random_Forest.joblib"
+  },
+  {
+    "target": "Pour",
+    "model": "TabM",
+    "status": "TRAINED",
+    "artifact": "artifacts/Pour_TabM.pt"
+  },
+  {
+    "target": "Pour",
+    "model": "LimiX",
+    "status": "TRAINED",
+    "artifact": "artifacts/Pour_LimiX.npz"
+  }
+]

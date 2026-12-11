@@ -1,0 +1,11 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.verification/
+backup-before-integration-*/
+checkpoints/*.ckpt
+web/frontend/node_modules/
+web/frontend/.npm-cache/
+web/frontend/*.tsbuildinfo
+web/frontend/dist/
+results/web-runs/

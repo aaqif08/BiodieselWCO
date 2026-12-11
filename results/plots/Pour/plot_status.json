@@ -1,0 +1,17 @@
+{
+  "plots": [
+    "raincloud",
+    "ridgeline",
+    "parallel",
+    "taylor",
+    "radar",
+    "bland",
+    "predicted",
+    "residual",
+    "publication",
+    "importance",
+    "surface",
+    "contour"
+  ],
+  "notes": {}
+}

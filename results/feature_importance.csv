@@ -1,0 +1,191 @@
+target,model,feature,importance,method
+BD_Visc,Elastic_Net,num__WCO_Dens,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,num__WCO_Visc,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,num__FFA_AN,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,num__T,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,num__t,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,num__MeOH,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,num__Cat,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,cat__oil_type_COCONUT,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,cat__oil_type_GROUNDNUT,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,cat__oil_type_MUSTARD,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,cat__oil_type_PALM,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,cat__oil_type_RICE BRAN,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,cat__oil_type_SESAME,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,cat__oil_type_SOYBEAN,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,cat__oil_type_SUNFLOWER,0.0,Absolute standardized-target coefficient
+BD_Visc,Elastic_Net,cat__oil_type_WCO,0.0,Absolute standardized-target coefficient
+BD_Visc,Random_Forest,num__WCO_Dens,0.27790020902064966,Impurity decrease
+BD_Visc,Random_Forest,num__WCO_Visc,0.03220200362702712,Impurity decrease
+BD_Visc,Random_Forest,num__FFA_AN,0.11805664750778468,Impurity decrease
+BD_Visc,Random_Forest,num__T,0.018980887432528678,Impurity decrease
+BD_Visc,Random_Forest,num__t,0.01842973530387904,Impurity decrease
+BD_Visc,Random_Forest,num__MeOH,0.01394930837108868,Impurity decrease
+BD_Visc,Random_Forest,num__Cat,0.42773560472082434,Impurity decrease
+BD_Visc,Random_Forest,cat__oil_type_COCONUT,0.038941564486530654,Impurity decrease
+BD_Visc,Random_Forest,cat__oil_type_GROUNDNUT,0.023308582251426232,Impurity decrease
+BD_Visc,Random_Forest,cat__oil_type_MUSTARD,0.0036398806119083754,Impurity decrease
+BD_Visc,Random_Forest,cat__oil_type_PALM,0.001999037048783919,Impurity decrease
+BD_Visc,Random_Forest,cat__oil_type_RICE BRAN,0.002833728955777555,Impurity decrease
+BD_Visc,Random_Forest,cat__oil_type_SESAME,0.0010139140752792508,Impurity decrease
+BD_Visc,Random_Forest,cat__oil_type_SOYBEAN,0.018219649860222887,Impurity decrease
+BD_Visc,Random_Forest,cat__oil_type_SUNFLOWER,0.0007785745330449078,Impurity decrease
+BD_Visc,Random_Forest,cat__oil_type_WCO,0.0020106721932439784,Impurity decrease
+BD_Dens,Elastic_Net,num__WCO_Dens,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,num__WCO_Visc,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,num__FFA_AN,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,num__T,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,num__t,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,num__MeOH,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,num__Cat,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,cat__oil_type_COCONUT,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,cat__oil_type_GROUNDNUT,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,cat__oil_type_MUSTARD,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,cat__oil_type_PALM,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,cat__oil_type_RICE BRAN,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,cat__oil_type_SESAME,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,cat__oil_type_SOYBEAN,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,cat__oil_type_SUNFLOWER,0.0,Absolute standardized-target coefficient
+BD_Dens,Elastic_Net,cat__oil_type_WCO,0.0,Absolute standardized-target coefficient
+BD_Dens,Random_Forest,num__WCO_Dens,0.27068051708113877,Impurity decrease
+BD_Dens,Random_Forest,num__WCO_Visc,0.05577810521455295,Impurity decrease
+BD_Dens,Random_Forest,num__FFA_AN,0.1698337496844251,Impurity decrease
+BD_Dens,Random_Forest,num__T,0.04286876956667816,Impurity decrease
+BD_Dens,Random_Forest,num__t,0.0910899956973119,Impurity decrease
+BD_Dens,Random_Forest,num__MeOH,0.04921608214415114,Impurity decrease
+BD_Dens,Random_Forest,num__Cat,0.19313818289747536,Impurity decrease
+BD_Dens,Random_Forest,cat__oil_type_COCONUT,0.028095229381108703,Impurity decrease
+BD_Dens,Random_Forest,cat__oil_type_GROUNDNUT,0.01965130570749299,Impurity decrease
+BD_Dens,Random_Forest,cat__oil_type_MUSTARD,0.00445893057875664,Impurity decrease
+BD_Dens,Random_Forest,cat__oil_type_PALM,0.017124037411937958,Impurity decrease
+BD_Dens,Random_Forest,cat__oil_type_RICE BRAN,0.01848854390107522,Impurity decrease
+BD_Dens,Random_Forest,cat__oil_type_SESAME,0.00576765966098055,Impurity decrease
+BD_Dens,Random_Forest,cat__oil_type_SOYBEAN,0.00986351044718526,Impurity decrease
+BD_Dens,Random_Forest,cat__oil_type_SUNFLOWER,0.009385320690728812,Impurity decrease
+BD_Dens,Random_Forest,cat__oil_type_WCO,0.01456005993500042,Impurity decrease
+Flash,Elastic_Net,num__WCO_Dens,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,num__WCO_Visc,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,num__FFA_AN,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,num__T,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,num__t,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,num__MeOH,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,num__Cat,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,cat__oil_type_COCONUT,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,cat__oil_type_GROUNDNUT,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,cat__oil_type_MUSTARD,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,cat__oil_type_PALM,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,cat__oil_type_RICE BRAN,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,cat__oil_type_SESAME,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,cat__oil_type_SOYBEAN,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,cat__oil_type_SUNFLOWER,0.0,Absolute standardized-target coefficient
+Flash,Elastic_Net,cat__oil_type_WCO,0.0,Absolute standardized-target coefficient
+Flash,Random_Forest,num__WCO_Dens,0.12903768015946424,Impurity decrease
+Flash,Random_Forest,num__WCO_Visc,0.06182063385765638,Impurity decrease
+Flash,Random_Forest,num__FFA_AN,0.05248282379228604,Impurity decrease
+Flash,Random_Forest,num__T,0.11125884192190537,Impurity decrease
+Flash,Random_Forest,num__t,0.11479019015762129,Impurity decrease
+Flash,Random_Forest,num__MeOH,0.0602929586960097,Impurity decrease
+Flash,Random_Forest,num__Cat,0.09331870682018989,Impurity decrease
+Flash,Random_Forest,cat__oil_type_COCONUT,0.0897061036631176,Impurity decrease
+Flash,Random_Forest,cat__oil_type_GROUNDNUT,0.008599396294026927,Impurity decrease
+Flash,Random_Forest,cat__oil_type_MUSTARD,0.0094214412311717,Impurity decrease
+Flash,Random_Forest,cat__oil_type_PALM,0.05024387397996187,Impurity decrease
+Flash,Random_Forest,cat__oil_type_RICE BRAN,0.028999464509801797,Impurity decrease
+Flash,Random_Forest,cat__oil_type_SESAME,0.07505794574711327,Impurity decrease
+Flash,Random_Forest,cat__oil_type_SOYBEAN,0.03964551629359002,Impurity decrease
+Flash,Random_Forest,cat__oil_type_SUNFLOWER,0.028996365023151345,Impurity decrease
+Flash,Random_Forest,cat__oil_type_WCO,0.04632805785293252,Impurity decrease
+CV,Elastic_Net,num__WCO_Dens,0.08169908092114869,Absolute standardized-target coefficient
+CV,Elastic_Net,num__WCO_Visc,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,num__FFA_AN,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,num__T,0.09749482118256653,Absolute standardized-target coefficient
+CV,Elastic_Net,num__t,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,num__MeOH,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,num__Cat,0.1117832836076072,Absolute standardized-target coefficient
+CV,Elastic_Net,cat__oil_type_COCONUT,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,cat__oil_type_GROUNDNUT,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,cat__oil_type_MUSTARD,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,cat__oil_type_PALM,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,cat__oil_type_RICE BRAN,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,cat__oil_type_SESAME,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,cat__oil_type_SOYBEAN,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,cat__oil_type_SUNFLOWER,0.0,Absolute standardized-target coefficient
+CV,Elastic_Net,cat__oil_type_WCO,0.0,Absolute standardized-target coefficient
+CV,Random_Forest,num__WCO_Dens,0.06943801788516936,Impurity decrease
+CV,Random_Forest,num__WCO_Visc,0.023545718239851642,Impurity decrease
+CV,Random_Forest,num__FFA_AN,0.03634296744782609,Impurity decrease
+CV,Random_Forest,num__T,0.13541736118059874,Impurity decrease
+CV,Random_Forest,num__t,0.20262713619927133,Impurity decrease
+CV,Random_Forest,num__MeOH,0.038781207963104615,Impurity decrease
+CV,Random_Forest,num__Cat,0.10366046828765257,Impurity decrease
+CV,Random_Forest,cat__oil_type_COCONUT,0.04264709487398275,Impurity decrease
+CV,Random_Forest,cat__oil_type_GROUNDNUT,0.0029829375112046344,Impurity decrease
+CV,Random_Forest,cat__oil_type_MUSTARD,0.02052915572616468,Impurity decrease
+CV,Random_Forest,cat__oil_type_PALM,0.023507256782864243,Impurity decrease
+CV,Random_Forest,cat__oil_type_RICE BRAN,0.009183741874945233,Impurity decrease
+CV,Random_Forest,cat__oil_type_SESAME,0.21891197794234205,Impurity decrease
+CV,Random_Forest,cat__oil_type_SOYBEAN,0.027525416576252165,Impurity decrease
+CV,Random_Forest,cat__oil_type_SUNFLOWER,0.015707105677314478,Impurity decrease
+CV,Random_Forest,cat__oil_type_WCO,0.029192435831455386,Impurity decrease
+Cloud,Elastic_Net,num__WCO_Dens,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,num__WCO_Visc,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,num__FFA_AN,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,num__T,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,num__t,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,num__MeOH,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,num__Cat,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,cat__oil_type_COCONUT,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,cat__oil_type_GROUNDNUT,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,cat__oil_type_MUSTARD,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,cat__oil_type_PALM,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,cat__oil_type_RICE BRAN,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,cat__oil_type_SOYBEAN,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,cat__oil_type_SUNFLOWER,0.0,Absolute standardized-target coefficient
+Cloud,Elastic_Net,cat__oil_type_WCO,0.0,Absolute standardized-target coefficient
+Cloud,Random_Forest,num__WCO_Dens,0.04332204280349387,Impurity decrease
+Cloud,Random_Forest,num__WCO_Visc,0.02291665746362812,Impurity decrease
+Cloud,Random_Forest,num__FFA_AN,0.062859369140569,Impurity decrease
+Cloud,Random_Forest,num__T,0.10849774380729757,Impurity decrease
+Cloud,Random_Forest,num__t,0.0350873136492714,Impurity decrease
+Cloud,Random_Forest,num__MeOH,0.014196319208401644,Impurity decrease
+Cloud,Random_Forest,num__Cat,0.38812620359669275,Impurity decrease
+Cloud,Random_Forest,cat__oil_type_COCONUT,0.01322740564911592,Impurity decrease
+Cloud,Random_Forest,cat__oil_type_GROUNDNUT,9.465479909825898e-05,Impurity decrease
+Cloud,Random_Forest,cat__oil_type_MUSTARD,0.02763286472817074,Impurity decrease
+Cloud,Random_Forest,cat__oil_type_PALM,0.0737936091526472,Impurity decrease
+Cloud,Random_Forest,cat__oil_type_RICE BRAN,0.010521438576004623,Impurity decrease
+Cloud,Random_Forest,cat__oil_type_SOYBEAN,0.0,Impurity decrease
+Cloud,Random_Forest,cat__oil_type_SUNFLOWER,0.039480595430411415,Impurity decrease
+Cloud,Random_Forest,cat__oil_type_WCO,0.16024378199519768,Impurity decrease
+Pour,Elastic_Net,num__WCO_Dens,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,num__WCO_Visc,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,num__FFA_AN,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,num__T,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,num__t,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,num__MeOH,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,num__Cat,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,cat__oil_type_COCONUT,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,cat__oil_type_GROUNDNUT,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,cat__oil_type_MUSTARD,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,cat__oil_type_PALM,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,cat__oil_type_RICE BRAN,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,cat__oil_type_SESAME,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,cat__oil_type_SOYBEAN,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,cat__oil_type_SUNFLOWER,0.0,Absolute standardized-target coefficient
+Pour,Elastic_Net,cat__oil_type_WCO,0.0,Absolute standardized-target coefficient
+Pour,Random_Forest,num__WCO_Dens,0.0806309038797875,Impurity decrease
+Pour,Random_Forest,num__WCO_Visc,0.06079976885983579,Impurity decrease
+Pour,Random_Forest,num__FFA_AN,0.04545921439035664,Impurity decrease
+Pour,Random_Forest,num__T,0.12935645812645227,Impurity decrease
+Pour,Random_Forest,num__t,0.05109786653324847,Impurity decrease
+Pour,Random_Forest,num__MeOH,0.018245156357963484,Impurity decrease
+Pour,Random_Forest,num__Cat,0.0629356849039705,Impurity decrease
+Pour,Random_Forest,cat__oil_type_COCONUT,0.004500171575034613,Impurity decrease
+Pour,Random_Forest,cat__oil_type_GROUNDNUT,0.02217612864222301,Impurity decrease
+Pour,Random_Forest,cat__oil_type_MUSTARD,0.07311511052052728,Impurity decrease
+Pour,Random_Forest,cat__oil_type_PALM,0.3331411091190606,Impurity decrease
+Pour,Random_Forest,cat__oil_type_RICE BRAN,0.0058553376681202635,Impurity decrease
+Pour,Random_Forest,cat__oil_type_SESAME,0.0331651630290395,Impurity decrease
+Pour,Random_Forest,cat__oil_type_SOYBEAN,0.005739456031017657,Impurity decrease
+Pour,Random_Forest,cat__oil_type_SUNFLOWER,0.01845981961681269,Impurity decrease
+Pour,Random_Forest,cat__oil_type_WCO,0.055322650746549906,Impurity decrease

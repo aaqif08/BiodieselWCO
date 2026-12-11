@@ -1,0 +1,4 @@
+-r ../../requirements-plots.txt
+fastapi==0.166.0
+uvicorn==0.56.0
+python-multipart==0.0.34

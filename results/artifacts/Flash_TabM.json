@@ -1,0 +1,221 @@
+{
+  "target": "Flash",
+  "model": "TabM",
+  "model_version": "2.0.0",
+  "target_unit": "\u00b0C",
+  "features": [
+    {
+      "column": "oil_type",
+      "name": "Feedstock",
+      "unit": null,
+      "observed": 76,
+      "type": "category",
+      "values": [
+        "COCONUT",
+        "GROUNDNUT",
+        "MUSTARD",
+        "PALM",
+        "RICE BRAN",
+        "SESAME",
+        "SOYBEAN",
+        "SUNFLOWER",
+        "WCO"
+      ],
+      "category_counts": {
+        "WCO": 18,
+        "PALM": 10,
+        "SOYBEAN": 10,
+        "SUNFLOWER": 8,
+        "RICE BRAN": 7,
+        "SESAME": 6,
+        "GROUNDNUT": 6,
+        "MUSTARD": 6,
+        "COCONUT": 5
+      }
+    },
+    {
+      "column": "WCO_Dens",
+      "name": "Feedstock density",
+      "unit": "kg/m\u00b3",
+      "observed": 23,
+      "type": "number",
+      "range": [
+        865.0,
+        955.0
+      ],
+      "median": 915.0
+    },
+    {
+      "column": "WCO_Visc",
+      "name": "Feedstock viscosity",
+      "unit": "mm\u00b2/s",
+      "observed": 22,
+      "type": "number",
+      "range": [
+        12.0,
+        57.92
+      ],
+      "median": 32.900000000000006
+    },
+    {
+      "column": "FFA_AN",
+      "name": "FFA / acid number",
+      "unit": "workbook scale",
+      "observed": 20,
+      "type": "number",
+      "range": [
+        0.03,
+        1.17
+      ],
+      "median": 0.37
+    },
+    {
+      "column": "T",
+      "name": "Reaction temperature",
+      "unit": "\u00b0C",
+      "observed": 48,
+      "type": "number",
+      "range": [
+        50.0,
+        105.0
+      ],
+      "median": 60.0
+    },
+    {
+      "column": "t",
+      "name": "Reaction time",
+      "unit": "min",
+      "observed": 43,
+      "type": "number",
+      "range": [
+        3.0,
+        240.0
+      ],
+      "median": 60.0
+    },
+    {
+      "column": "MeOH",
+      "name": "Methanol-to-oil ratio",
+      "unit": "ratio (workbook scale)",
+      "observed": 48,
+      "type": "number",
+      "range": [
+        3.0,
+        30.0
+      ],
+      "median": 6.0
+    },
+    {
+      "column": "Cat",
+      "name": "Catalyst loading",
+      "unit": "workbook scale",
+      "observed": 45,
+      "type": "number",
+      "range": [
+        0.3,
+        25.0
+      ],
+      "median": 1.0
+    }
+  ],
+  "evaluation": {
+    "target": "Flash",
+    "model": "TabM",
+    "r2": -0.06465344785502558,
+    "rmse": 39.901407164034026,
+    "mae": 34.69613379227488,
+    "mape_pct": null,
+    "fit_seconds": 0.6222068000024592,
+    "predict_seconds": 0.010862300001463154,
+    "refit_seconds": 0.08744490000026417,
+    "n_records": 76,
+    "n_publications": 52,
+    "folds": 5
+  },
+  "seed": 42,
+  "trained_at": "2026-12-10T19:36:34.202115+00:00",
+  "packages": {
+    "python": "3.14.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.10.0",
+    "joblib": "1.6.0",
+    "openpyxl": "3.1.5",
+    "torch": "2.15.0",
+    "tabm": "0.0.3",
+    "ldm-limix": "2.0.0"
+  },
+  "dataset_sha256": "8fba7ec953843590c2dd31cca1939de6709c6ed3ce4c421882c0f13054f55aa2",
+  "settings": {
+    "epochs": 1,
+    "patience": 20,
+    "k": 16,
+    "hidden": 64,
+    "seed": 42,
+    "maximum_epochs": 120
+  },
+  "fold_settings": [
+    {
+      "fold": 1,
+      "settings": {
+        "epochs": 1,
+        "patience": 20,
+        "k": 16,
+        "hidden": 64,
+        "seed": 42,
+        "maximum_epochs": 120
+      }
+    },
+    {
+      "fold": 2,
+      "settings": {
+        "epochs": 11,
+        "patience": 20,
+        "k": 16,
+        "hidden": 64,
+        "seed": 42,
+        "maximum_epochs": 120
+      }
+    },
+    {
+      "fold": 3,
+      "settings": {
+        "epochs": 1,
+        "patience": 20,
+        "k": 16,
+        "hidden": 64,
+        "seed": 42,
+        "maximum_epochs": 120
+      }
+    },
+    {
+      "fold": 4,
+      "settings": {
+        "epochs": 6,
+        "patience": 20,
+        "k": 16,
+        "hidden": 64,
+        "seed": 42,
+        "maximum_epochs": 120
+      }
+    },
+    {
+      "fold": 5,
+      "settings": {
+        "epochs": 20,
+        "patience": 20,
+        "k": 16,
+        "hidden": 64,
+        "seed": 42,
+        "maximum_epochs": 120
+      }
+    }
+  ],
+  "preprocessing": "Fold-fitted median imputation and one-hot encoding; numeric scaling for Elastic Net and TabM.",
+  "limitations": "Workbook-reported values and source IDs lack a bibliography and unit definitions. Units are inferred where indicated. Sample-level pairing, test conditions, and source measurements could not be independently verified. For exploratory research only.",
+  "preprocessor_artifact": "artifacts/Flash_TabM.pre.joblib",
+  "artifact": "artifacts/Flash_TabM.pt",
+  "format": "pytorch"
+}

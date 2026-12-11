@@ -1,0 +1,404 @@
+{
+  "target": "Flash",
+  "model": "LimiX",
+  "model_version": "2.0.0",
+  "target_unit": "\u00b0C",
+  "features": [
+    {
+      "column": "oil_type",
+      "name": "Feedstock",
+      "unit": null,
+      "observed": 76,
+      "type": "category",
+      "values": [
+        "COCONUT",
+        "GROUNDNUT",
+        "MUSTARD",
+        "PALM",
+        "RICE BRAN",
+        "SESAME",
+        "SOYBEAN",
+        "SUNFLOWER",
+        "WCO"
+      ],
+      "category_counts": {
+        "WCO": 18,
+        "PALM": 10,
+        "SOYBEAN": 10,
+        "SUNFLOWER": 8,
+        "RICE BRAN": 7,
+        "SESAME": 6,
+        "GROUNDNUT": 6,
+        "MUSTARD": 6,
+        "COCONUT": 5
+      }
+    },
+    {
+      "column": "WCO_Dens",
+      "name": "Feedstock density",
+      "unit": "kg/m\u00b3",
+      "observed": 23,
+      "type": "number",
+      "range": [
+        865.0,
+        955.0
+      ],
+      "median": 915.0
+    },
+    {
+      "column": "WCO_Visc",
+      "name": "Feedstock viscosity",
+      "unit": "mm\u00b2/s",
+      "observed": 22,
+      "type": "number",
+      "range": [
+        12.0,
+        57.92
+      ],
+      "median": 32.900000000000006
+    },
+    {
+      "column": "FFA_AN",
+      "name": "FFA / acid number",
+      "unit": "workbook scale",
+      "observed": 20,
+      "type": "number",
+      "range": [
+        0.03,
+        1.17
+      ],
+      "median": 0.37
+    },
+    {
+      "column": "T",
+      "name": "Reaction temperature",
+      "unit": "\u00b0C",
+      "observed": 48,
+      "type": "number",
+      "range": [
+        50.0,
+        105.0
+      ],
+      "median": 60.0
+    },
+    {
+      "column": "t",
+      "name": "Reaction time",
+      "unit": "min",
+      "observed": 43,
+      "type": "number",
+      "range": [
+        3.0,
+        240.0
+      ],
+      "median": 60.0
+    },
+    {
+      "column": "MeOH",
+      "name": "Methanol-to-oil ratio",
+      "unit": "ratio (workbook scale)",
+      "observed": 48,
+      "type": "number",
+      "range": [
+        3.0,
+        30.0
+      ],
+      "median": 6.0
+    },
+    {
+      "column": "Cat",
+      "name": "Catalyst loading",
+      "unit": "workbook scale",
+      "observed": 45,
+      "type": "number",
+      "range": [
+        0.3,
+        25.0
+      ],
+      "median": 1.0
+    }
+  ],
+  "evaluation": {
+    "target": "Flash",
+    "model": "LimiX",
+    "r2": -0.20518219676640892,
+    "rmse": 42.45320014145417,
+    "mae": 34.16309341125939,
+    "mape_pct": null,
+    "fit_seconds": 0.19292049999785377,
+    "predict_seconds": 115.48269819999405,
+    "refit_seconds": 0.03572599999824888,
+    "n_records": 76,
+    "n_publications": 52,
+    "folds": 5
+  },
+  "seed": 42,
+  "trained_at": "2026-12-10T19:38:29.931024+00:00",
+  "packages": {
+    "python": "3.14.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.10.0",
+    "joblib": "1.6.0",
+    "openpyxl": "3.1.5",
+    "torch": "2.15.0",
+    "tabm": "0.0.3",
+    "ldm-limix": "2.0.0"
+  },
+  "dataset_sha256": "8fba7ec953843590c2dd31cca1939de6709c6ed3ce4c421882c0f13054f55aa2",
+  "settings": {
+    "device": "cpu",
+    "method": "in-context regression"
+  },
+  "fold_settings": [
+    {
+      "fold": 1,
+      "settings": {
+        "device": "cpu",
+        "method": "in-context regression"
+      }
+    },
+    {
+      "fold": 2,
+      "settings": {
+        "device": "cpu",
+        "method": "in-context regression"
+      }
+    },
+    {
+      "fold": 3,
+      "settings": {
+        "device": "cpu",
+        "method": "in-context regression"
+      }
+    },
+    {
+      "fold": 4,
+      "settings": {
+        "device": "cpu",
+        "method": "in-context regression"
+      }
+    },
+    {
+      "fold": 5,
+      "settings": {
+        "device": "cpu",
+        "method": "in-context regression"
+      }
+    }
+  ],
+  "preprocessing": "Fold-fitted median imputation and one-hot encoding; numeric scaling for Elastic Net and TabM.",
+  "limitations": "Workbook-reported values and source IDs lack a bibliography and unit definitions. Units are inferred where indicated. Sample-level pairing, test conditions, and source measurements could not be independently verified. For exploratory research only.",
+  "preprocessor_artifact": "artifacts/Flash_LimiX.pre.joblib",
+  "artifact": "artifacts/Flash_LimiX.npz",
+  "format": "limix-context",
+  "limix_config": [
+    {
+      "RebalanceFeatureDistribution": {
+        "worker_tags": [
+          "quantile_uniform_all_data"
+        ],
+        "discrete_flag": false,
+        "original_flag": true,
+        "svd_tag": "svd"
+      },
+      "CategoricalFeatureEncoder": {
+        "encoding_strategy": "ordinal_strict_feature_shuffled"
+      },
+      "FeatureShuffler": {
+        "mode": "shuffle"
+      },
+      "retrieval_config": {
+        "use_retrieval": false,
+        "retrieval_before_preprocessing": false,
+        "calculate_feature_attention": false,
+        "calculate_sample_attention": false,
+        "subsample_ratio": 0.7,
+        "subsample_type": "sample",
+        "use_type": "mixed"
+      }
+    },
+    {
+      "RebalanceFeatureDistribution": {
+        "worker_tags": [
+          "quantile_uniform_all_data"
+        ],
+        "discrete_flag": false,
+        "original_flag": true,
+        "svd_tag": "svd"
+      },
+      "CategoricalFeatureEncoder": {
+        "encoding_strategy": "ordinal_strict_feature_shuffled"
+      },
+      "FeatureShuffler": {
+        "mode": "shuffle"
+      },
+      "retrieval_config": {
+        "use_retrieval": false,
+        "retrieval_before_preprocessing": false,
+        "calculate_feature_attention": false,
+        "calculate_sample_attention": false,
+        "subsample_ratio": 0.7,
+        "subsample_type": "sample",
+        "use_type": "mixed"
+      }
+    },
+    {
+      "RebalanceFeatureDistribution": {
+        "worker_tags": [
+          "quantile_uniform_all_data"
+        ],
+        "discrete_flag": false,
+        "original_flag": true,
+        "svd_tag": "svd"
+      },
+      "CategoricalFeatureEncoder": {
+        "encoding_strategy": "ordinal_strict_feature_shuffled"
+      },
+      "FeatureShuffler": {
+        "mode": "shuffle"
+      },
+      "retrieval_config": {
+        "use_retrieval": false,
+        "retrieval_before_preprocessing": false,
+        "calculate_feature_attention": false,
+        "calculate_sample_attention": false,
+        "subsample_ratio": 0.7,
+        "subsample_type": "sample",
+        "use_type": "mixed"
+      }
+    },
+    {
+      "RebalanceFeatureDistribution": {
+        "worker_tags": [
+          "quantile_uniform_all_data"
+        ],
+        "discrete_flag": false,
+        "original_flag": true,
+        "svd_tag": "svd"
+      },
+      "CategoricalFeatureEncoder": {
+        "encoding_strategy": "ordinal_strict_feature_shuffled"
+      },
+      "FeatureShuffler": {
+        "mode": "shuffle"
+      },
+      "retrieval_config": {
+        "use_retrieval": false,
+        "retrieval_before_preprocessing": false,
+        "calculate_feature_attention": false,
+        "calculate_sample_attention": false,
+        "subsample_ratio": 0.7,
+        "subsample_type": "sample",
+        "use_type": "mixed"
+      }
+    },
+    {
+      "RebalanceFeatureDistribution": {
+        "worker_tags": [
+          "power"
+        ],
+        "discrete_flag": false,
+        "original_flag": false,
+        "svd_tag": null
+      },
+      "CategoricalFeatureEncoder": {
+        "encoding_strategy": "onehot"
+      },
+      "FeatureShuffler": {
+        "mode": "shuffle"
+      },
+      "retrieval_config": {
+        "use_retrieval": false,
+        "retrieval_before_preprocessing": false,
+        "calculate_feature_attention": false,
+        "calculate_sample_attention": false,
+        "subsample_ratio": 0.7,
+        "subsample_type": "sample",
+        "use_type": "mixed"
+      }
+    },
+    {
+      "RebalanceFeatureDistribution": {
+        "worker_tags": [
+          "power"
+        ],
+        "discrete_flag": false,
+        "original_flag": false,
+        "svd_tag": null
+      },
+      "CategoricalFeatureEncoder": {
+        "encoding_strategy": "onehot"
+      },
+      "FeatureShuffler": {
+        "mode": "shuffle"
+      },
+      "retrieval_config": {
+        "use_retrieval": false,
+        "retrieval_before_preprocessing": false,
+        "calculate_feature_attention": false,
+        "calculate_sample_attention": false,
+        "subsample_ratio": 0.7,
+        "subsample_type": "sample",
+        "use_type": "mixed"
+      }
+    },
+    {
+      "RebalanceFeatureDistribution": {
+        "worker_tags": [
+          "power"
+        ],
+        "discrete_flag": false,
+        "original_flag": false,
+        "svd_tag": null
+      },
+      "CategoricalFeatureEncoder": {
+        "encoding_strategy": "onehot"
+      },
+      "FeatureShuffler": {
+        "mode": "shuffle"
+      },
+      "retrieval_config": {
+        "use_retrieval": false,
+        "retrieval_before_preprocessing": false,
+        "calculate_feature_attention": false,
+        "calculate_sample_attention": false,
+        "subsample_ratio": 0.7,
+        "subsample_type": "sample",
+        "use_type": "mixed"
+      }
+    },
+    {
+      "RebalanceFeatureDistribution": {
+        "worker_tags": [
+          "power"
+        ],
+        "discrete_flag": false,
+        "original_flag": false,
+        "svd_tag": null
+      },
+      "CategoricalFeatureEncoder": {
+        "encoding_strategy": "onehot"
+      },
+      "FeatureShuffler": {
+        "mode": "shuffle"
+      },
+      "retrieval_config": {
+        "use_retrieval": false,
+        "retrieval_before_preprocessing": false,
+        "calculate_feature_attention": false,
+        "calculate_sample_attention": false,
+        "subsample_ratio": 0.7,
+        "subsample_type": "sample",
+        "use_type": "mixed"
+      }
+    }
+  ],
+  "limix_checkpoint": {
+    "name": "LimiX-2M.ckpt",
+    "sha256": "16f385d5201dc17cd6a8eb18becb0b4f8b3603838423b9f06062106acc965513"
+  },
+  "limix_source_revision": "98f5b556713cdea318e40cd37f50f002755f9283"
+}

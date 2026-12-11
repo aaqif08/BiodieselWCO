@@ -1,0 +1,196 @@
+{
+  "target": "BD_Dens",
+  "model": "Elastic_Net",
+  "model_version": "2.0.0",
+  "target_unit": "kg/m\u00b3",
+  "features": [
+    {
+      "column": "oil_type",
+      "name": "Feedstock",
+      "unit": null,
+      "observed": 94,
+      "type": "category",
+      "values": [
+        "COCONUT",
+        "GROUNDNUT",
+        "MUSTARD",
+        "PALM",
+        "RICE BRAN",
+        "SESAME",
+        "SOYBEAN",
+        "SUNFLOWER",
+        "WCO"
+      ],
+      "category_counts": {
+        "WCO": 20,
+        "SOYBEAN": 12,
+        "PALM": 11,
+        "COCONUT": 10,
+        "SUNFLOWER": 10,
+        "MUSTARD": 8,
+        "GROUNDNUT": 8,
+        "RICE BRAN": 8,
+        "SESAME": 7
+      }
+    },
+    {
+      "column": "WCO_Dens",
+      "name": "Feedstock density",
+      "unit": "kg/m\u00b3",
+      "observed": 30,
+      "type": "number",
+      "range": [
+        865.0,
+        955.0
+      ],
+      "median": 914.7
+    },
+    {
+      "column": "WCO_Visc",
+      "name": "Feedstock viscosity",
+      "unit": "mm\u00b2/s",
+      "observed": 29,
+      "type": "number",
+      "range": [
+        12.0,
+        63.4
+      ],
+      "median": 33.4
+    },
+    {
+      "column": "FFA_AN",
+      "name": "FFA / acid number",
+      "unit": "workbook scale",
+      "observed": 26,
+      "type": "number",
+      "range": [
+        0.03,
+        2.1425
+      ],
+      "median": 0.3833
+    },
+    {
+      "column": "T",
+      "name": "Reaction temperature",
+      "unit": "\u00b0C",
+      "observed": 59,
+      "type": "number",
+      "range": [
+        25.0,
+        105.0
+      ],
+      "median": 60.0
+    },
+    {
+      "column": "t",
+      "name": "Reaction time",
+      "unit": "min",
+      "observed": 53,
+      "type": "number",
+      "range": [
+        3.0,
+        360.0
+      ],
+      "median": 75.0
+    },
+    {
+      "column": "MeOH",
+      "name": "Methanol-to-oil ratio",
+      "unit": "ratio (workbook scale)",
+      "observed": 59,
+      "type": "number",
+      "range": [
+        1.0,
+        30.0
+      ],
+      "median": 6.0
+    },
+    {
+      "column": "Cat",
+      "name": "Catalyst loading",
+      "unit": "workbook scale",
+      "observed": 55,
+      "type": "number",
+      "range": [
+        0.3,
+        25.0
+      ],
+      "median": 1.0
+    }
+  ],
+  "evaluation": {
+    "target": "BD_Dens",
+    "model": "Elastic_Net",
+    "r2": -0.05721626463358187,
+    "rmse": 24.08137526705089,
+    "mae": 14.485552440951837,
+    "mape_pct": 1.6868436044717685,
+    "fit_seconds": 3.082359900003212,
+    "predict_seconds": 0.013783099991997005,
+    "refit_seconds": 0.6336125000016182,
+    "n_records": 94,
+    "n_publications": 68,
+    "folds": 5
+  },
+  "seed": 42,
+  "trained_at": "2026-12-10T19:31:29.520242+00:00",
+  "packages": {
+    "python": "3.14.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.10.0",
+    "joblib": "1.6.0",
+    "openpyxl": "3.1.5",
+    "torch": "2.15.0",
+    "tabm": "0.0.3",
+    "ldm-limix": "2.0.0"
+  },
+  "dataset_sha256": "8fba7ec953843590c2dd31cca1939de6709c6ed3ce4c421882c0f13054f55aa2",
+  "settings": {
+    "alpha": 1.0,
+    "l1_ratio": 0.9
+  },
+  "fold_settings": [
+    {
+      "fold": 1,
+      "settings": {
+        "alpha": 1.0,
+        "l1_ratio": 0.9
+      }
+    },
+    {
+      "fold": 2,
+      "settings": {
+        "alpha": 1.0,
+        "l1_ratio": 0.9
+      }
+    },
+    {
+      "fold": 3,
+      "settings": {
+        "alpha": 1.0,
+        "l1_ratio": 0.9
+      }
+    },
+    {
+      "fold": 4,
+      "settings": {
+        "alpha": 1.0,
+        "l1_ratio": 0.9
+      }
+    },
+    {
+      "fold": 5,
+      "settings": {
+        "alpha": 0.3,
+        "l1_ratio": 0.5
+      }
+    }
+  ],
+  "preprocessing": "Fold-fitted median imputation and one-hot encoding; numeric scaling for Elastic Net and TabM.",
+  "limitations": "Workbook-reported values and source IDs lack a bibliography and unit definitions. Units are inferred where indicated. Sample-level pairing, test conditions, and source measurements could not be independently verified. For exploratory research only.",
+  "artifact": "artifacts/BD_Dens_Elastic_Net.joblib",
+  "format": "joblib"
+}

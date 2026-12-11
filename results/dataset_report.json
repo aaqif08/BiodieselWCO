@@ -1,0 +1,317 @@
+{
+  "dataset_sha256": "8fba7ec953843590c2dd31cca1939de6709c6ed3ce4c421882c0f13054f55aa2",
+  "primary_sheet": "final_data_filled",
+  "provenance_sheet": "final_data_with_NA",
+  "alignment": {
+    "key": "excel_row_in_raw",
+    "identity_columns": [
+      "excel_row_in_raw",
+      "oil_type",
+      "source_id",
+      "src_inferred"
+    ],
+    "verified": true
+  },
+  "records": 123,
+  "publication_groups": 75,
+  "unknown_publication_records": 3,
+  "inferred_publication_records": 20,
+  "feedstocks": {
+    "WCO": 26,
+    "PALM": 17,
+    "SOYBEAN": 16,
+    "COCONUT": 13,
+    "SUNFLOWER": 12,
+    "MUSTARD": 12,
+    "GROUNDNUT": 10,
+    "RICE BRAN": 9,
+    "SESAME": 8
+  },
+  "fields": [
+    {
+      "column": "WCO_Dens",
+      "name": "Feedstock density",
+      "unit": "kg/m\u00b3",
+      "reported": 43,
+      "missing": 80,
+      "workbook_filled": 80,
+      "altered_reported": 0,
+      "range": [
+        865.0,
+        955.0
+      ]
+    },
+    {
+      "column": "WCO_Visc",
+      "name": "Feedstock viscosity",
+      "unit": "mm\u00b2/s",
+      "reported": 43,
+      "missing": 80,
+      "workbook_filled": 80,
+      "altered_reported": 0,
+      "range": [
+        12.0,
+        63.4
+      ]
+    },
+    {
+      "column": "FFA_AN",
+      "name": "FFA / acid number",
+      "unit": "workbook scale",
+      "reported": 34,
+      "missing": 89,
+      "workbook_filled": 89,
+      "altered_reported": 0,
+      "range": [
+        0.03,
+        2.1425
+      ]
+    },
+    {
+      "column": "T",
+      "name": "Reaction temperature",
+      "unit": "\u00b0C",
+      "reported": 75,
+      "missing": 48,
+      "workbook_filled": 48,
+      "altered_reported": 0,
+      "range": [
+        25.0,
+        105.0
+      ]
+    },
+    {
+      "column": "t",
+      "name": "Reaction time",
+      "unit": "min",
+      "reported": 69,
+      "missing": 54,
+      "workbook_filled": 54,
+      "altered_reported": 0,
+      "range": [
+        3.0,
+        360.0
+      ]
+    },
+    {
+      "column": "MeOH",
+      "name": "Methanol-to-oil ratio",
+      "unit": "ratio (workbook scale)",
+      "reported": 75,
+      "missing": 48,
+      "workbook_filled": 48,
+      "altered_reported": 0,
+      "range": [
+        1.0,
+        30.0
+      ]
+    },
+    {
+      "column": "Cat",
+      "name": "Catalyst loading",
+      "unit": "workbook scale",
+      "reported": 71,
+      "missing": 52,
+      "workbook_filled": 52,
+      "altered_reported": 0,
+      "range": [
+        0.3,
+        25.0
+      ]
+    },
+    {
+      "column": "BD_Visc",
+      "name": "Biodiesel viscosity",
+      "unit": "mm\u00b2/s",
+      "reported": 100,
+      "missing": 23,
+      "workbook_filled": 23,
+      "altered_reported": 0,
+      "range": [
+        1.4625,
+        30.8
+      ],
+      "evaluation_records": 94,
+      "publication_groups": 67,
+      "excluded_unknown_source": 0,
+      "collapsed_equivalent_rows": 6
+    },
+    {
+      "column": "BD_Dens",
+      "name": "Biodiesel density",
+      "unit": "kg/m\u00b3",
+      "reported": 100,
+      "missing": 23,
+      "workbook_filled": 23,
+      "altered_reported": 0,
+      "range": [
+        746.0,
+        940.0
+      ],
+      "evaluation_records": 94,
+      "publication_groups": 68,
+      "excluded_unknown_source": 0,
+      "collapsed_equivalent_rows": 6
+    },
+    {
+      "column": "Flash",
+      "name": "Flash point",
+      "unit": "\u00b0C",
+      "reported": 83,
+      "missing": 40,
+      "workbook_filled": 40,
+      "altered_reported": 0,
+      "range": [
+        42.0,
+        213.0
+      ],
+      "evaluation_records": 76,
+      "publication_groups": 52,
+      "excluded_unknown_source": 0,
+      "collapsed_equivalent_rows": 7
+    },
+    {
+      "column": "CV",
+      "name": "Calorific value",
+      "unit": "MJ/kg",
+      "reported": 77,
+      "missing": 46,
+      "workbook_filled": 46,
+      "altered_reported": 0,
+      "range": [
+        35.385,
+        46.50942
+      ],
+      "evaluation_records": 77,
+      "publication_groups": 54,
+      "excluded_unknown_source": 0,
+      "collapsed_equivalent_rows": 0
+    },
+    {
+      "column": "Cloud",
+      "name": "Cloud point",
+      "unit": "\u00b0C",
+      "reported": 28,
+      "missing": 95,
+      "workbook_filled": 95,
+      "altered_reported": 0,
+      "range": [
+        -14.0,
+        14.0
+      ],
+      "evaluation_records": 27,
+      "publication_groups": 16,
+      "excluded_unknown_source": 0,
+      "collapsed_equivalent_rows": 1
+    },
+    {
+      "column": "Pour",
+      "name": "Pour point",
+      "unit": "\u00b0C",
+      "reported": 52,
+      "missing": 71,
+      "workbook_filled": 71,
+      "altered_reported": 0,
+      "range": [
+        -16.0,
+        11.2
+      ],
+      "evaluation_records": 44,
+      "publication_groups": 27,
+      "excluded_unknown_source": 0,
+      "collapsed_equivalent_rows": 8
+    },
+    {
+      "column": "BSFC",
+      "name": "BSFC",
+      "unit": null,
+      "reported": 36,
+      "missing": 87,
+      "workbook_filled": 87,
+      "altered_reported": 0,
+      "range": [
+        0.212,
+        0.82
+      ]
+    },
+    {
+      "column": "BTE",
+      "name": "BTE",
+      "unit": null,
+      "reported": 41,
+      "missing": 82,
+      "workbook_filled": 82,
+      "altered_reported": 0,
+      "range": [
+        18.0,
+        41.78
+      ]
+    },
+    {
+      "column": "CO",
+      "name": "CO",
+      "unit": null,
+      "reported": 48,
+      "missing": 75,
+      "workbook_filled": 75,
+      "altered_reported": 0,
+      "range": [
+        0.0,
+        1.4
+      ]
+    },
+    {
+      "column": "CO2",
+      "name": "CO2",
+      "unit": null,
+      "reported": 28,
+      "missing": 95,
+      "workbook_filled": 95,
+      "altered_reported": 0,
+      "range": [
+        0.59,
+        14.9
+      ]
+    },
+    {
+      "column": "Smoke",
+      "name": "Smoke",
+      "unit": null,
+      "reported": 24,
+      "missing": 99,
+      "workbook_filled": 99,
+      "altered_reported": 0,
+      "range": [
+        0.0101,
+        75.0
+      ]
+    },
+    {
+      "column": "NOx",
+      "name": "NOx",
+      "unit": null,
+      "reported": 63,
+      "missing": 60,
+      "workbook_filled": 60,
+      "altered_reported": 0,
+      "range": [
+        62.58,
+        3690.0
+      ]
+    },
+    {
+      "column": "HC",
+      "name": "HC",
+      "unit": null,
+      "reported": 45,
+      "missing": 78,
+      "workbook_filled": 78,
+      "altered_reported": 0,
+      "range": [
+        0.48,
+        209.82
+      ]
+    }
+  ],
+  "limitations": "Workbook-reported values and source IDs lack a bibliography and unit definitions. Units are inferred where indicated. Sample-level pairing, test conditions, and source measurements could not be independently verified. For exploratory research only."
+}
