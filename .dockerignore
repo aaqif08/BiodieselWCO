@@ -1,0 +1,10 @@
+.git
+.venv*
+.verification
+backup-before-integration-*
+**/__pycache__
+**/node_modules
+web/frontend/dist
+web/frontend/.npm-cache
+results/web-runs
+checkpoints/*.ckpt
